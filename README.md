@@ -1,17 +1,18 @@
-# Daily weather message
+# Get the weather each day without checking
 
-**Platform:** Zapier
+## The business problem
 
-Sends the current weather to Telegram every day.
+Checking the weather every day is easy to forget when plans depend on it.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to deliver a daily update to help with planning.
 
-1. A daily schedule starts the Zap.
-2. Weather by Zapier gets the current weather.
-3. Telegram sends the message.
+## What happens
 
-**Tools:** Schedule, Weather, Telegram
+1. Each day, the current weather is collected.
+2. It is sent on Telegram.
 
-**Note:** Toggle was off when captured.
+![How it is built](screenshot.png)
+
+**Built with:** Zapier
